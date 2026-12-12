@@ -25,7 +25,7 @@ class Ball:
 ball = Ball(0,120)
 
 def draw():
-    screen.clear
+    screen.clear()
     ball.draw()
 
 def update(dt):
