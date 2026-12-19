@@ -22,7 +22,7 @@ class Ball:
         pos = (self.x,self.y)
         screen.draw.filled_circle(pos,self.radius,CLR)
 
-ball = Ball(0,120)
+ball = Ball(70,120)
 
 def draw():
     screen.clear()
